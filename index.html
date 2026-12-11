@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OBMC SKILLS TEST</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #ffffff;
+            border-bottom: 3px solid #173F70;
+        }
+
+        .navbar-brand {
+            color: #173F70;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: #333333;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: #D4A62A;
+        }
+
+        /* Welcome Section */
+        .welcome {
+            background-color: #F2F5F9;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .welcome h1 {
+            color: #173F70;
+            font-weight: bold;
+        }
+
+        .welcome h2 {
+            color: #D4A62A;
+            font-size: 25px;
+        }
+
+        /* Section Titles */
+        .section-title {
+            color: #173F70;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* Image Placeholders */
+        .photo-placeholder {
+            background-color: #E8EDF3;
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Program Cards */
+        .card {
+            border: none;
+            border-radius: 12px;
+        }
+
+        .card-title {
+            color: #173F70;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #173F70;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                O.B. MONTESSORI CENTER
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="courses.html">Courses Offer</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="enroll.html">Enroll Now</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutus.html">About the Group</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome">
+
+        <div class="container">
+
+            <h2>O.B. Montessori Center</h2>
+
+            <h1>A Diamond Legacy of Learning</h1>
+
+            <p class="mt-3">
+                Welcome to Operation Brotherhood Montessori Center!
+                Discover a school where students learn, grow,
+                and develop their skills for the future.
+            </p>
+
+            
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT OBMC -->
+    <section class="container my-5">
+
+        <h2 class="section-title">About OBMC</h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+
+                <!-- PLACEHOLDER FOR SCHOOL PHOTO -->
+
+                <img src="obmc.png"
+                    alt="OBMC"
+                    class="img-fluid rounded">
+
+            </div>
+
+            <div class="col-md-6">
+
+                <h3>Educating Future Leaders</h3>
+
+                <p>
+                    O.B. Montessori Center is a progressive,
+                    co-educational school in the Philippines
+                    offering education from Pre-Kindergarten
+                    to Grade 12.
+                </p>
+
+                <p>
+                    Inspired by the Montessori approach,
+                    OBMC encourages students to become
+                    independent, responsible, productive,
+                    and lifelong learners.
+                </p>
+
+                <p>
+                    Through meaningful learning experiences,
+                    students are prepared to face challenges
+                    and become future leaders.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+      <!-- Enrollment Form Card -->
+      <div class="form-card bg-light shadow rounded p-4 p-md-5 mx-auto">
+        <form>
+
+          <!-- Section 1: Student Information -->
+          <h2 class="h4 mb-3">Student Information</h2>
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <label for="firstName" class="form-label">First Name</label>
+              <input type="text" class="form-control" id="firstName" placeholder="John" required>
+            </div>
+            <div class="col-md-6">
+              <label for="lastName" class="form-label">Last Name</label>
+              <input type="text" class="form-control" id="lastName" placeholder="Doe" required>
+            </div>
+            <div class="col-md-4">
+              <label for="birthDate" class="form-label">Birth Date</label>
+              <input type="date" class="form-control" id="birthDate" required>
+            </div>
+            <div class="col-md-4">
+              <label for="gender" class="form-label">Gender</label>
+              <select class="form-select" id="gender" required>
+                <option value="" selected disabled>Select...</option>
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+              </select>
+            </div>
+            <div class="col-md-4">
+              <label for="gradeLevel" class="form-label">Grade Level</label>
+              <select class="form-select" id="gradeLevel" required>
+                <option value="" selected disabled>Select...</option>
+                <option value="Grade 7">Grade 7</option>
+                <option value="Grade 8">Grade 8</option>
+                <option value="Grade 9">Grade 9</option>
+                <option value="Grade 10">Grade 10</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Section 2: Contact Details -->
+          <h2 class="h4 mb-3">Contact Details</h2>
+          <div class="row g-3 mb-4">
+            <div class="col-12">
+              <label for="emailAddress" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="emailAddress" placeholder="student@example.com" required>
+            </div>
+            <div class="col-12">
+              <label for="contactNumber" class="form-label">Contact Number</label>
+              <input type="tel" class="form-control" id="contactNumber" placeholder="0912-345-6789" required>
+            </div>
+          </div>
+
+          <!-- Section 3: Other Information -->
+          <h2 class="h4 mb-3">Other Information</h2>
+          <div class="mb-3">
+            <label class="form-label d-block">Mode of Learning</label>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="learningMode" id="modeOnline" value="Online" required>
+              <label class="form-check-label" for="modeOnline">Online</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="radio" name="learningMode" id="modeF2F" value="Face-to-Face">
+              <label class="form-check-label" for="modeF2F">Face-to-Face</label>
+            </div>
+          </div>
+
+          <div class="form-check mb-4">
+            <input class="form-check-input" type="checkbox" id="confirmInfo" required>
+            <label class="form-check-label" for="confirmInfo">
+              I confirm that the information provided is true and complete.
+            </label>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="text-center mt-4">
+            <button type="submit" class="btn btn-primary px-4 py-2">Submit Enrollment</button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer text-white text-center py-3">
+    <div class="container">
+      <small>© 2026 Student Enrollment Page | Patawaran | 9-Topaz</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
